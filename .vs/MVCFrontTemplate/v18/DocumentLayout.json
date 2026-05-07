@@ -1,0 +1,261 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\MVC-Details-Page-main\\MVC-Details-Page-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AB93CBB3-69B9-4489-96BE-C48948B1CC83}|MVCFrontTemplate\\MVCFrontTemplate.csproj|c:\\users\\user\\desktop\\mvc-details-page-main\\mvc-details-page-main\\mvcfronttemplate\\controllers\\portfoliocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB93CBB3-69B9-4489-96BE-C48948B1CC83}|MVCFrontTemplate\\MVCFrontTemplate.csproj|solutionrelative:mvcfronttemplate\\controllers\\portfoliocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB93CBB3-69B9-4489-96BE-C48948B1CC83}|MVCFrontTemplate\\MVCFrontTemplate.csproj|c:\\users\\user\\desktop\\mvc-details-page-main\\mvc-details-page-main\\mvcfronttemplate\\models\\portfolio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB93CBB3-69B9-4489-96BE-C48948B1CC83}|MVCFrontTemplate\\MVCFrontTemplate.csproj|solutionrelative:mvcfronttemplate\\models\\portfolio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB93CBB3-69B9-4489-96BE-C48948B1CC83}|MVCFrontTemplate\\MVCFrontTemplate.csproj|c:\\users\\user\\desktop\\mvc-details-page-main\\mvc-details-page-main\\mvcfronttemplate\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB93CBB3-69B9-4489-96BE-C48948B1CC83}|MVCFrontTemplate\\MVCFrontTemplate.csproj|solutionrelative:mvcfronttemplate\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB93CBB3-69B9-4489-96BE-C48948B1CC83}|MVCFrontTemplate\\MVCFrontTemplate.csproj|c:\\users\\user\\desktop\\mvc-details-page-main\\mvc-details-page-main\\mvcfronttemplate\\views\\shared\\_layout.cshtml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{AB93CBB3-69B9-4489-96BE-C48948B1CC83}|MVCFrontTemplate\\MVCFrontTemplate.csproj|solutionrelative:mvcfronttemplate\\views\\shared\\_layout.cshtml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB93CBB3-69B9-4489-96BE-C48948B1CC83}|MVCFrontTemplate\\MVCFrontTemplate.csproj|c:\\users\\user\\desktop\\mvc-details-page-main\\mvc-details-page-main\\mvcfronttemplate\\views\\portfolio\\details.cshtml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AB93CBB3-69B9-4489-96BE-C48948B1CC83}|MVCFrontTemplate\\MVCFrontTemplate.csproj|solutionrelative:mvcfronttemplate\\views\\portfolio\\details.cshtml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB93CBB3-69B9-4489-96BE-C48948B1CC83}|MVCFrontTemplate\\MVCFrontTemplate.csproj|c:\\users\\user\\desktop\\mvc-details-page-main\\mvc-details-page-main\\mvcfronttemplate\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AB93CBB3-69B9-4489-96BE-C48948B1CC83}|MVCFrontTemplate\\MVCFrontTemplate.csproj|solutionrelative:mvcfronttemplate\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB93CBB3-69B9-4489-96BE-C48948B1CC83}|MVCFrontTemplate\\MVCFrontTemplate.csproj|c:\\users\\user\\desktop\\mvc-details-page-main\\mvc-details-page-main\\mvcfronttemplate\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AB93CBB3-69B9-4489-96BE-C48948B1CC83}|MVCFrontTemplate\\MVCFrontTemplate.csproj|solutionrelative:mvcfronttemplate\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB93CBB3-69B9-4489-96BE-C48948B1CC83}|MVCFrontTemplate\\MVCFrontTemplate.csproj|c:\\users\\user\\desktop\\mvc-details-page-main\\mvc-details-page-main\\mvcfronttemplate\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB93CBB3-69B9-4489-96BE-C48948B1CC83}|MVCFrontTemplate\\MVCFrontTemplate.csproj|solutionrelative:mvcfronttemplate\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB93CBB3-69B9-4489-96BE-C48948B1CC83}|MVCFrontTemplate\\MVCFrontTemplate.csproj|c:\\users\\user\\desktop\\mvc-details-page-main\\mvc-details-page-main\\mvcfronttemplate\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB93CBB3-69B9-4489-96BE-C48948B1CC83}|MVCFrontTemplate\\MVCFrontTemplate.csproj|solutionrelative:mvcfronttemplate\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB93CBB3-69B9-4489-96BE-C48948B1CC83}|MVCFrontTemplate\\MVCFrontTemplate.csproj|c:\\users\\user\\desktop\\mvc-details-page-main\\mvc-details-page-main\\mvcfronttemplate\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB93CBB3-69B9-4489-96BE-C48948B1CC83}|MVCFrontTemplate\\MVCFrontTemplate.csproj|solutionrelative:mvcfronttemplate\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB93CBB3-69B9-4489-96BE-C48948B1CC83}|MVCFrontTemplate\\MVCFrontTemplate.csproj|c:\\users\\user\\desktop\\mvc-details-page-main\\mvc-details-page-main\\mvcfronttemplate\\views\\portfolio\\index.cshtml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AB93CBB3-69B9-4489-96BE-C48948B1CC83}|MVCFrontTemplate\\MVCFrontTemplate.csproj|solutionrelative:mvcfronttemplate\\views\\portfolio\\index.cshtml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB93CBB3-69B9-4489-96BE-C48948B1CC83}|MVCFrontTemplate\\MVCFrontTemplate.csproj|c:\\users\\user\\desktop\\mvc-details-page-main\\mvc-details-page-main\\mvcfronttemplate\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB93CBB3-69B9-4489-96BE-C48948B1CC83}|MVCFrontTemplate\\MVCFrontTemplate.csproj|solutionrelative:mvcfronttemplate\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB93CBB3-69B9-4489-96BE-C48948B1CC83}|MVCFrontTemplate\\MVCFrontTemplate.csproj|c:\\users\\user\\desktop\\mvc-details-page-main\\mvc-details-page-main\\mvcfronttemplate\\views\\team\\index.cshtml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AB93CBB3-69B9-4489-96BE-C48948B1CC83}|MVCFrontTemplate\\MVCFrontTemplate.csproj|solutionrelative:mvcfronttemplate\\views\\team\\index.cshtml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB93CBB3-69B9-4489-96BE-C48948B1CC83}|MVCFrontTemplate\\MVCFrontTemplate.csproj|c:\\users\\user\\desktop\\mvc-details-page-main\\mvc-details-page-main\\mvcfronttemplate\\migrations\\20260505175450_addsocialmediarelation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB93CBB3-69B9-4489-96BE-C48948B1CC83}|MVCFrontTemplate\\MVCFrontTemplate.csproj|solutionrelative:mvcfronttemplate\\migrations\\20260505175450_addsocialmediarelation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB93CBB3-69B9-4489-96BE-C48948B1CC83}|MVCFrontTemplate\\MVCFrontTemplate.csproj|c:\\users\\user\\desktop\\mvc-details-page-main\\mvc-details-page-main\\mvcfronttemplate\\migrations\\20260506191847_addportfolioandcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB93CBB3-69B9-4489-96BE-C48948B1CC83}|MVCFrontTemplate\\MVCFrontTemplate.csproj|solutionrelative:mvcfronttemplate\\migrations\\20260506191847_addportfolioandcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\MVC-Details-Page-main\\MVC-Details-Page-main\\MVCFrontTemplate\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "MVCFrontTemplate\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\MVC-Details-Page-main\\MVC-Details-Page-main\\MVCFrontTemplate\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "MVCFrontTemplate\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T17:52:22.834Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\MVC-Details-Page-main\\MVC-Details-Page-main\\MVCFrontTemplate\\Models\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "MVCFrontTemplate\\Models\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\MVC-Details-Page-main\\MVC-Details-Page-main\\MVCFrontTemplate\\Models\\BaseEntity.cs",
+              "RelativeToolTip": "MVCFrontTemplate\\Models\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T18:54:43.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\MVC-Details-Page-main\\MVC-Details-Page-main\\MVCFrontTemplate\\Program.cs",
+              "RelativeDocumentMoniker": "MVCFrontTemplate\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\MVC-Details-Page-main\\MVC-Details-Page-main\\MVCFrontTemplate\\Program.cs",
+              "RelativeToolTip": "MVCFrontTemplate\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T18:54:31.372Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\MVC-Details-Page-main\\MVC-Details-Page-main\\MVCFrontTemplate\\Views\\Portfolio\\Details.cshtml",
+              "RelativeDocumentMoniker": "MVCFrontTemplate\\Views\\Portfolio\\Details.cshtml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\MVC-Details-Page-main\\MVC-Details-Page-main\\MVCFrontTemplate\\Views\\Portfolio\\Details.cshtml",
+              "RelativeToolTip": "MVCFrontTemplate\\Views\\Portfolio\\Details.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-06T19:17:00.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\MVC-Details-Page-main\\MVC-Details-Page-main\\MVCFrontTemplate\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "MVCFrontTemplate\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\MVC-Details-Page-main\\MVC-Details-Page-main\\MVCFrontTemplate\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "MVCFrontTemplate\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAPsAAAAAAAAAAAAYwBYBAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-06T19:17:21.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Portfolio.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\MVC-Details-Page-main\\MVC-Details-Page-main\\MVCFrontTemplate\\Models\\Portfolio.cs",
+              "RelativeDocumentMoniker": "MVCFrontTemplate\\Models\\Portfolio.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\MVC-Details-Page-main\\MVC-Details-Page-main\\MVCFrontTemplate\\Models\\Portfolio.cs",
+              "RelativeToolTip": "MVCFrontTemplate\\Models\\Portfolio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T19:14:52.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PortfolioController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\MVC-Details-Page-main\\MVC-Details-Page-main\\MVCFrontTemplate\\Controllers\\PortfolioController.cs",
+              "RelativeDocumentMoniker": "MVCFrontTemplate\\Controllers\\PortfolioController.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\MVC-Details-Page-main\\MVC-Details-Page-main\\MVCFrontTemplate\\Controllers\\PortfolioController.cs",
+              "RelativeToolTip": "MVCFrontTemplate\\Controllers\\PortfolioController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T19:15:21.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\MVC-Details-Page-main\\MVC-Details-Page-main\\MVCFrontTemplate\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "MVCFrontTemplate\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\User\\Desktop\\MVC-Details-Page-main\\MVC-Details-Page-main\\MVCFrontTemplate\\appsettings.Development.json",
+              "RelativeToolTip": "MVCFrontTemplate\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-05T17:55:54.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\MVC-Details-Page-main\\MVC-Details-Page-main\\MVCFrontTemplate\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "MVCFrontTemplate\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\MVC-Details-Page-main\\MVC-Details-Page-main\\MVCFrontTemplate\\Models\\Category.cs",
+              "RelativeToolTip": "MVCFrontTemplate\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T19:14:31.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\MVC-Details-Page-main\\MVC-Details-Page-main\\MVCFrontTemplate\\appsettings.json",
+              "RelativeDocumentMoniker": "MVCFrontTemplate\\appsettings.json",
+              "ToolTip": "C:\\Users\\User\\Desktop\\MVC-Details-Page-main\\MVC-Details-Page-main\\MVCFrontTemplate\\appsettings.json",
+              "RelativeToolTip": "MVCFrontTemplate\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-05T17:55:53.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\MVC-Details-Page-main\\MVC-Details-Page-main\\MVCFrontTemplate\\Views\\Portfolio\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVCFrontTemplate\\Views\\Portfolio\\Index.cshtml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\MVC-Details-Page-main\\MVC-Details-Page-main\\MVCFrontTemplate\\Views\\Portfolio\\Index.cshtml",
+              "RelativeToolTip": "MVCFrontTemplate\\Views\\Portfolio\\Index.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAqwCsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-06T19:16:42.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "20260506191847_AddPortfolioAndCategory.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\MVC-Details-Page-main\\MVC-Details-Page-main\\MVCFrontTemplate\\Migrations\\20260506191847_AddPortfolioAndCategory.cs",
+              "RelativeDocumentMoniker": "MVCFrontTemplate\\Migrations\\20260506191847_AddPortfolioAndCategory.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\MVC-Details-Page-main\\MVC-Details-Page-main\\MVCFrontTemplate\\Migrations\\20260506191847_AddPortfolioAndCategory.cs",
+              "RelativeToolTip": "MVCFrontTemplate\\Migrations\\20260506191847_AddPortfolioAndCategory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T19:18:47.233Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\MVC-Details-Page-main\\MVC-Details-Page-main\\MVCFrontTemplate\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "MVCFrontTemplate\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\MVC-Details-Page-main\\MVC-Details-Page-main\\MVCFrontTemplate\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "MVCFrontTemplate\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T18:54:34.032Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "20260505175450_AddSocialMediaRelation.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\MVC-Details-Page-main\\MVC-Details-Page-main\\MVCFrontTemplate\\Migrations\\20260505175450_AddSocialMediaRelation.cs",
+              "RelativeDocumentMoniker": "MVCFrontTemplate\\Migrations\\20260505175450_AddSocialMediaRelation.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\MVC-Details-Page-main\\MVC-Details-Page-main\\MVCFrontTemplate\\Migrations\\20260505175450_AddSocialMediaRelation.cs",
+              "RelativeToolTip": "MVCFrontTemplate\\Migrations\\20260505175450_AddSocialMediaRelation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T17:54:50.43Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\MVC-Details-Page-main\\MVC-Details-Page-main\\MVCFrontTemplate\\Views\\Team\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVCFrontTemplate\\Views\\Team\\Index.cshtml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\MVC-Details-Page-main\\MVC-Details-Page-main\\MVCFrontTemplate\\Views\\Team\\Index.cshtml",
+              "RelativeToolTip": "MVCFrontTemplate\\Views\\Team\\Index.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAkwDUAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-05T17:50:20.858Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

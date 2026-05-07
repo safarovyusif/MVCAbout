@@ -1,0 +1,54 @@
+﻿@model IEnumerable<MVCFrontTemplate.Models.TeamMember>
+
+@{
+    ViewData["Title"] = "Team";
+}
+
+<main class="main">
+
+    <div class="page-title" data-aos="fade">
+        <div class="container">
+            <nav class="breadcrumbs">
+                <ol>
+                    <li><a asp-controller="Home" asp-action="Index">Home</a></li>
+                    <li class="current">Team</li>
+                </ol>
+            </nav>
+            <h1>Team</h1>
+        </div>
+    </div>
+
+    <section id="team" class="team section">
+        <div class="container">
+            <div class="row gy-4">
+
+                @foreach (var member in Model)
+                {
+                    <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+                        <div class="team-member d-flex align-items-start">
+                            <div class="pic">
+                                <img src="~/assets/img/person/@member.Image" class="img-fluid" alt="@member.Name">
+                            </div>
+                            <div class="member-info">
+                                <h4>@member.Name</h4>
+                                <span>@member.Position</span>
+                                <p>@member.Description</p>
+                                <div class="social">
+                                    @if (member.SocialMedias != null)
+                                    {
+                                        foreach (var social in member.SocialMedias)
+                                        {
+                                            <a href="@social.Url"><i class="@social.Icon"></i></a>
+                                        }
+                                    }
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                }
+
+            </div>
+        </div>
+    </section>
+
+</main>

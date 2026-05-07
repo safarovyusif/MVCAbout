@@ -1,0 +1,537 @@
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\bin\Debug\net7.0\appsettings.Development.json
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\bin\Debug\net7.0\appsettings.json
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\bin\Debug\net7.0\MVCFrontTemplate.staticwebassets.runtime.json
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\bin\Debug\net7.0\MVCFrontTemplate.exe
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\bin\Debug\net7.0\MVCFrontTemplate.deps.json
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\bin\Debug\net7.0\MVCFrontTemplate.runtimeconfig.json
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\bin\Debug\net7.0\MVCFrontTemplate.dll
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\bin\Debug\net7.0\MVCFrontTemplate.pdb
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\bin\Debug\net7.0\Azure.Core.dll
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\bin\Debug\net7.0\Azure.Identity.dll
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\bin\Debug\net7.0\Humanizer.dll
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.Data.SqlClient.dll
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.Identity.Client.dll
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.SqlServer.Server.dll
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\bin\Debug\net7.0\Mono.TextTemplating.dll
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\bin\Debug\net7.0\System.CodeDom.dll
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\bin\Debug\net7.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\bin\Debug\net7.0\System.Drawing.Common.dll
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\bin\Debug\net7.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\bin\Debug\net7.0\System.Memory.Data.dll
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\bin\Debug\net7.0\System.Runtime.Caching.dll
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\bin\Debug\net7.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\bin\Debug\net7.0\System.Security.Permissions.dll
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\bin\Debug\net7.0\System.Windows.Extensions.dll
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\bin\Debug\net7.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\bin\Debug\net7.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.csproj.AssemblyReference.cache
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.AssemblyInfoInputs.cache
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.AssemblyInfo.cs
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.csproj.CoreCompileInputs.cache
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.RazorAssemblyInfo.cache
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.RazorAssemblyInfo.cs
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\obj\Debug\net7.0\staticwebassets\msbuild.MVCFrontTemplate.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\obj\Debug\net7.0\staticwebassets\msbuild.build.MVCFrontTemplate.props
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\obj\Debug\net7.0\staticwebassets\msbuild.buildMultiTargeting.MVCFrontTemplate.props
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\obj\Debug\net7.0\staticwebassets\msbuild.buildTransitive.MVCFrontTemplate.props
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\obj\Debug\net7.0\staticwebassets.pack.json
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\obj\Debug\net7.0\staticwebassets.build.json
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\obj\Debug\net7.0\staticwebassets.development.json
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\obj\Debug\net7.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\obj\Debug\net7.0\scopedcss\bundle\MVCFrontTemplate.styles.css
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\obj\Debug\net7.0\scopedcss\projectbundle\MVCFrontTemplate.bundle.scp.css
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.csproj.CopyComplete
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.dll
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\obj\Debug\net7.0\refint\MVCFrontTemplate.dll
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.pdb
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.genruntimeconfig.cache
+C:\Users\Ikinci Novbe\Desktop\ClassWorkTask\MVCFrontTemplate\MVCFrontTemplate\obj\Debug\net7.0\ref\MVCFrontTemplate.dll
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\bin\Debug\net7.0\appsettings.Development.json
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\bin\Debug\net7.0\appsettings.json
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\bin\Debug\net7.0\MVCFrontTemplate.staticwebassets.runtime.json
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\bin\Debug\net7.0\MVCFrontTemplate.exe
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\bin\Debug\net7.0\MVCFrontTemplate.deps.json
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\bin\Debug\net7.0\MVCFrontTemplate.runtimeconfig.json
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\bin\Debug\net7.0\MVCFrontTemplate.dll
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\bin\Debug\net7.0\MVCFrontTemplate.pdb
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\bin\Debug\net7.0\Azure.Core.dll
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\bin\Debug\net7.0\Azure.Identity.dll
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\bin\Debug\net7.0\Humanizer.dll
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.Data.SqlClient.dll
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.Identity.Client.dll
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.SqlServer.Server.dll
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\bin\Debug\net7.0\Mono.TextTemplating.dll
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\bin\Debug\net7.0\System.CodeDom.dll
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\bin\Debug\net7.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\bin\Debug\net7.0\System.Drawing.Common.dll
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\bin\Debug\net7.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\bin\Debug\net7.0\System.Memory.Data.dll
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\bin\Debug\net7.0\System.Runtime.Caching.dll
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\bin\Debug\net7.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\bin\Debug\net7.0\System.Security.Permissions.dll
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\bin\Debug\net7.0\System.Windows.Extensions.dll
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\bin\Debug\net7.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\bin\Debug\net7.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.csproj.AssemblyReference.cache
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.AssemblyInfoInputs.cache
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.AssemblyInfo.cs
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.csproj.CoreCompileInputs.cache
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.RazorAssemblyInfo.cache
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.RazorAssemblyInfo.cs
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\obj\Debug\net7.0\staticwebassets\msbuild.MVCFrontTemplate.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\obj\Debug\net7.0\staticwebassets\msbuild.build.MVCFrontTemplate.props
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\obj\Debug\net7.0\staticwebassets\msbuild.buildMultiTargeting.MVCFrontTemplate.props
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\obj\Debug\net7.0\staticwebassets\msbuild.buildTransitive.MVCFrontTemplate.props
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\obj\Debug\net7.0\staticwebassets.pack.json
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\obj\Debug\net7.0\staticwebassets.build.json
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\obj\Debug\net7.0\staticwebassets.development.json
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\obj\Debug\net7.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\obj\Debug\net7.0\scopedcss\bundle\MVCFrontTemplate.styles.css
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\obj\Debug\net7.0\scopedcss\projectbundle\MVCFrontTemplate.bundle.scp.css
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.csproj.CopyComplete
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.dll
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\obj\Debug\net7.0\refint\MVCFrontTemplate.dll
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.pdb
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.genruntimeconfig.cache
+C:\Users\Ikinci Novbe\Desktop\EternaClassWork-main\MVCFrontTemplate\obj\Debug\net7.0\ref\MVCFrontTemplate.dll
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\appsettings.Development.json
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\appsettings.json
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\MVCFrontTemplate.staticwebassets.runtime.json
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\MVCFrontTemplate.staticwebassets.endpoints.json
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\MVCFrontTemplate.exe
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\MVCFrontTemplate.deps.json
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\MVCFrontTemplate.runtimeconfig.json
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\MVCFrontTemplate.dll
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\MVCFrontTemplate.pdb
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\Azure.Core.dll
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\Azure.Identity.dll
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\Humanizer.dll
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.Data.SqlClient.dll
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.Identity.Client.dll
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.SqlServer.Server.dll
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\Mono.TextTemplating.dll
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\System.CodeDom.dll
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\System.Configuration.ConfigurationManager.dll
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\System.Drawing.Common.dll
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\System.Memory.Data.dll
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\System.Runtime.Caching.dll
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\System.Security.Permissions.dll
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\System.Windows.Extensions.dll
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\obj\Debug\net7.0\rpswa.dswa.cache.json
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.AssemblyInfo.cs
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.RazorAssemblyInfo.cache
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.RazorAssemblyInfo.cs
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\obj\Debug\net7.0\rjimswa.dswa.cache.json
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\obj\Debug\net7.0\rjsmrazor.dswa.cache.json
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\obj\Debug\net7.0\rjsmcshtml.dswa.cache.json
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\obj\Debug\net7.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\obj\Debug\net7.0\scopedcss\bundle\MVCFrontTemplate.styles.css
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\obj\Debug\net7.0\scopedcss\projectbundle\MVCFrontTemplate.bundle.scp.css
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\obj\Debug\net7.0\staticwebassets.build.json
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\obj\Debug\net7.0\staticwebassets.build.json.cache
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\obj\Debug\net7.0\staticwebassets.development.json
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\obj\Debug\net7.0\staticwebassets.build.endpoints.json
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\obj\Debug\net7.0\swae.build.ex.cache
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\obj\Debug\net7.0\staticwebassets.upToDateCheck.txt
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\obj\Debug\net7.0\MVCFront.7E55FBB9.Up2Date
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.dll
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\obj\Debug\net7.0\refint\MVCFrontTemplate.dll
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.pdb
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.genruntimeconfig.cache
+C:\Users\User\Desktop\MVCTeamMember-main\MVCTeamMember-main\MVCFrontTemplate\obj\Debug\net7.0\ref\MVCFrontTemplate.dll
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\bin\Debug\net7.0\appsettings.Development.json
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\bin\Debug\net7.0\appsettings.json
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\bin\Debug\net7.0\MVCFrontTemplate.staticwebassets.runtime.json
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\bin\Debug\net7.0\MVCFrontTemplate.exe
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\bin\Debug\net7.0\MVCFrontTemplate.deps.json
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\bin\Debug\net7.0\MVCFrontTemplate.runtimeconfig.json
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\bin\Debug\net7.0\MVCFrontTemplate.dll
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\bin\Debug\net7.0\MVCFrontTemplate.pdb
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\bin\Debug\net7.0\Azure.Core.dll
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\bin\Debug\net7.0\Azure.Identity.dll
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\bin\Debug\net7.0\Humanizer.dll
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.Data.SqlClient.dll
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.Identity.Client.dll
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.SqlServer.Server.dll
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\bin\Debug\net7.0\Mono.TextTemplating.dll
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\bin\Debug\net7.0\System.CodeDom.dll
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\bin\Debug\net7.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\bin\Debug\net7.0\System.Drawing.Common.dll
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\bin\Debug\net7.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\bin\Debug\net7.0\System.Memory.Data.dll
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\bin\Debug\net7.0\System.Runtime.Caching.dll
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\bin\Debug\net7.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\bin\Debug\net7.0\System.Security.Permissions.dll
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\bin\Debug\net7.0\System.Windows.Extensions.dll
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\bin\Debug\net7.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\bin\Debug\net7.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.csproj.AssemblyReference.cache
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.AssemblyInfoInputs.cache
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.AssemblyInfo.cs
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.csproj.CoreCompileInputs.cache
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.RazorAssemblyInfo.cache
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.RazorAssemblyInfo.cs
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\obj\Debug\net7.0\staticwebassets\msbuild.MVCFrontTemplate.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\obj\Debug\net7.0\staticwebassets\msbuild.build.MVCFrontTemplate.props
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\obj\Debug\net7.0\staticwebassets\msbuild.buildMultiTargeting.MVCFrontTemplate.props
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\obj\Debug\net7.0\staticwebassets\msbuild.buildTransitive.MVCFrontTemplate.props
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\obj\Debug\net7.0\staticwebassets.pack.json
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\obj\Debug\net7.0\staticwebassets.build.json
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\obj\Debug\net7.0\staticwebassets.development.json
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\obj\Debug\net7.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\obj\Debug\net7.0\scopedcss\bundle\MVCFrontTemplate.styles.css
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\obj\Debug\net7.0\scopedcss\projectbundle\MVCFrontTemplate.bundle.scp.css
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.csproj.CopyComplete
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.dll
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\obj\Debug\net7.0\refint\MVCFrontTemplate.dll
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.pdb
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.genruntimeconfig.cache
+C:\Users\Ikinci Novbe\Source\Repos\MVC-One-to-Many\MVCFrontTemplate\obj\Debug\net7.0\ref\MVCFrontTemplate.dll
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\appsettings.Development.json
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\appsettings.json
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\MVCFrontTemplate.staticwebassets.runtime.json
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\MVCFrontTemplate.staticwebassets.endpoints.json
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\MVCFrontTemplate.exe
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\MVCFrontTemplate.deps.json
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\MVCFrontTemplate.runtimeconfig.json
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\MVCFrontTemplate.dll
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\MVCFrontTemplate.pdb
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\Azure.Core.dll
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\Azure.Identity.dll
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\Humanizer.dll
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.Data.SqlClient.dll
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.Identity.Client.dll
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.SqlServer.Server.dll
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\Mono.TextTemplating.dll
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\System.CodeDom.dll
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\System.Configuration.ConfigurationManager.dll
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\System.Drawing.Common.dll
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\System.Memory.Data.dll
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\System.Runtime.Caching.dll
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\System.Security.Permissions.dll
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\System.Windows.Extensions.dll
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\obj\Debug\net7.0\rpswa.dswa.cache.json
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.AssemblyInfo.cs
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.RazorAssemblyInfo.cache
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.RazorAssemblyInfo.cs
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\obj\Debug\net7.0\rjimswa.dswa.cache.json
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\obj\Debug\net7.0\rjsmrazor.dswa.cache.json
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\obj\Debug\net7.0\rjsmcshtml.dswa.cache.json
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\obj\Debug\net7.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\obj\Debug\net7.0\scopedcss\bundle\MVCFrontTemplate.styles.css
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\obj\Debug\net7.0\scopedcss\projectbundle\MVCFrontTemplate.bundle.scp.css
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\obj\Debug\net7.0\staticwebassets.build.json
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\obj\Debug\net7.0\staticwebassets.build.json.cache
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\obj\Debug\net7.0\staticwebassets.development.json
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\obj\Debug\net7.0\staticwebassets.build.endpoints.json
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\obj\Debug\net7.0\swae.build.ex.cache
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\obj\Debug\net7.0\staticwebassets.upToDateCheck.txt
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\obj\Debug\net7.0\MVCFront.7E55FBB9.Up2Date
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.dll
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\obj\Debug\net7.0\refint\MVCFrontTemplate.dll
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.pdb
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.genruntimeconfig.cache
+C:\Users\User\Desktop\MVC-One-to-Many-master\MVC-One-to-Many-master\MVCFrontTemplate\obj\Debug\net7.0\ref\MVCFrontTemplate.dll
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\appsettings.Development.json
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\appsettings.json
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\MVCFrontTemplate.staticwebassets.runtime.json
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\MVCFrontTemplate.staticwebassets.endpoints.json
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\MVCFrontTemplate.exe
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\MVCFrontTemplate.deps.json
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\MVCFrontTemplate.runtimeconfig.json
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\MVCFrontTemplate.dll
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\MVCFrontTemplate.pdb
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\Azure.Core.dll
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\Azure.Identity.dll
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\Humanizer.dll
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.Data.SqlClient.dll
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.Identity.Client.dll
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.SqlServer.Server.dll
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\Mono.TextTemplating.dll
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\System.CodeDom.dll
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\System.Configuration.ConfigurationManager.dll
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\System.Drawing.Common.dll
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\System.Memory.Data.dll
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\System.Runtime.Caching.dll
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\System.Security.Permissions.dll
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\System.Windows.Extensions.dll
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\obj\Debug\net7.0\rpswa.dswa.cache.json
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.AssemblyInfo.cs
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.RazorAssemblyInfo.cache
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.RazorAssemblyInfo.cs
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\obj\Debug\net7.0\rjimswa.dswa.cache.json
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\obj\Debug\net7.0\rjsmrazor.dswa.cache.json
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\obj\Debug\net7.0\rjsmcshtml.dswa.cache.json
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\obj\Debug\net7.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\obj\Debug\net7.0\scopedcss\bundle\MVCFrontTemplate.styles.css
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\obj\Debug\net7.0\scopedcss\projectbundle\MVCFrontTemplate.bundle.scp.css
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\obj\Debug\net7.0\staticwebassets.build.json
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\obj\Debug\net7.0\staticwebassets.build.json.cache
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\obj\Debug\net7.0\staticwebassets.development.json
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\obj\Debug\net7.0\staticwebassets.build.endpoints.json
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\obj\Debug\net7.0\swae.build.ex.cache
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\obj\Debug\net7.0\staticwebassets.upToDateCheck.txt
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\obj\Debug\net7.0\MVCFront.7E55FBB9.Up2Date
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.dll
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\obj\Debug\net7.0\refint\MVCFrontTemplate.dll
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.pdb
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.genruntimeconfig.cache
+C:\Users\User\Desktop\MVC-Details-Page-main\MVC-Details-Page-main\MVCFrontTemplate\obj\Debug\net7.0\ref\MVCFrontTemplate.dll
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\bin\Debug\net7.0\appsettings.Development.json
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\bin\Debug\net7.0\appsettings.json
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\bin\Debug\net7.0\MVCFrontTemplate.staticwebassets.runtime.json
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\bin\Debug\net7.0\MVCFrontTemplate.exe
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\bin\Debug\net7.0\MVCFrontTemplate.deps.json
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\bin\Debug\net7.0\MVCFrontTemplate.runtimeconfig.json
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\bin\Debug\net7.0\MVCFrontTemplate.dll
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\bin\Debug\net7.0\MVCFrontTemplate.pdb
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\bin\Debug\net7.0\Azure.Core.dll
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\bin\Debug\net7.0\Azure.Identity.dll
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\bin\Debug\net7.0\Humanizer.dll
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.Data.SqlClient.dll
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.Identity.Client.dll
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.SqlServer.Server.dll
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\bin\Debug\net7.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\bin\Debug\net7.0\Mono.TextTemplating.dll
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\bin\Debug\net7.0\System.CodeDom.dll
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\bin\Debug\net7.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\bin\Debug\net7.0\System.Drawing.Common.dll
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\bin\Debug\net7.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\bin\Debug\net7.0\System.Memory.Data.dll
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\bin\Debug\net7.0\System.Runtime.Caching.dll
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\bin\Debug\net7.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\bin\Debug\net7.0\System.Security.Permissions.dll
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\bin\Debug\net7.0\System.Windows.Extensions.dll
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\bin\Debug\net7.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\bin\Debug\net7.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\bin\Debug\net7.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.csproj.AssemblyReference.cache
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.AssemblyInfoInputs.cache
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.AssemblyInfo.cs
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.csproj.CoreCompileInputs.cache
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.RazorAssemblyInfo.cache
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.RazorAssemblyInfo.cs
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\obj\Debug\net7.0\staticwebassets\msbuild.MVCFrontTemplate.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\obj\Debug\net7.0\staticwebassets\msbuild.build.MVCFrontTemplate.props
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\obj\Debug\net7.0\staticwebassets\msbuild.buildMultiTargeting.MVCFrontTemplate.props
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\obj\Debug\net7.0\staticwebassets\msbuild.buildTransitive.MVCFrontTemplate.props
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\obj\Debug\net7.0\staticwebassets.pack.json
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\obj\Debug\net7.0\staticwebassets.build.json
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\obj\Debug\net7.0\staticwebassets.development.json
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\obj\Debug\net7.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\obj\Debug\net7.0\scopedcss\bundle\MVCFrontTemplate.styles.css
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\obj\Debug\net7.0\scopedcss\projectbundle\MVCFrontTemplate.bundle.scp.css
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.csproj.CopyComplete
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.dll
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\obj\Debug\net7.0\refint\MVCFrontTemplate.dll
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.pdb
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\obj\Debug\net7.0\MVCFrontTemplate.genruntimeconfig.cache
+C:\Users\Ikinci Novbe\Downloads\MVC-Details-Page-master\MVCFrontTemplate\obj\Debug\net7.0\ref\MVCFrontTemplate.dll
